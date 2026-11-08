@@ -1,0 +1,9 @@
+{
+  "uuid": "quick-settings-extensions-shortcut@cimplex",
+  "name": "Quick Settings Extensions Shortcut",
+  "description": "Adds an Extensions button next to the Settings gear in Quick Settings. Click it to open the Extensions app.",
+  "url": "https://github.com/Cimplex/GnomeQuickSettingsExtensionsShortcut",
+  "shell-version": ["50"],
+  "version": 1,
+  "version-name": "0.1.0"
+}
