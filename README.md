@@ -6,7 +6,7 @@ The button uses the same style as the buttons around it and the Extensions app's
 
 ## What you need
 
-- GNOME Shell 50 (tested on 50.6 under Wayland).
+- GNOME Shell 50 or 51 (tested on 50.6 under Wayland and 51.1 headless).
 - GNOME's Extensions app (`org.gnome.Extensions`). Most distributions ship it as `gnome-extensions-app`.
 
 ## Install

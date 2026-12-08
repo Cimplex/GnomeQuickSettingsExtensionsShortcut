@@ -1,1 +1,1 @@
-{"uuid": "qse-test-helper@local", "name": "QSE test helper", "description": "test only", "shell-version": ["50"]}
+{"uuid": "qse-test-helper@local", "name": "QSE test helper", "description": "test only", "shell-version": ["50", "51"]}
